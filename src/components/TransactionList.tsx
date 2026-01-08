@@ -1,5 +1,3 @@
-'use client';
-
 import Link from 'next/link';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
@@ -39,7 +37,7 @@ export default function TransactionList({ transactions, maxItems = 10 }: Transac
   const displayTransactions = transactions.slice(0, maxItems);
 
   return (
-    <div className="bg-card rounded-xl p-4 shadow-sm mb-4">
+    <div className="bg-card rounded-xl p-4 shadow-sm">
       <h2 className="text-lg font-bold mb-4 text-primary">Latest Transactions</h2>
       <div className="flex flex-col">
         {displayTransactions.map((transaction, index) => {
@@ -50,12 +48,12 @@ export default function TransactionList({ transactions, maxItems = 10 }: Transac
 
           return (
             <Link href={`/transaction/${transaction.id}`} key={transaction.id}>
-              <div className={`flex items-center py-3 cursor-pointer active:bg-gray-50 transition-colors ${!isLast ? 'border-b border-border' : ''}`}>
+              <div className={`flex items-center py-3 -mx-2 px-2 rounded-lg cursor-pointer hover:bg-black/5 active:bg-black/10 transition-colors duration-200 ${!isLast ? 'border-b border-border' : ''}`}>
                 <div
                   className="w-11 h-11 rounded-[10px] flex items-center justify-center mr-3 flex-shrink-0 text-white text-xl"
                   style={{ backgroundColor: iconColor }}
                 >
-                  <FontAwesomeIcon icon={icon} />
+                  <FontAwesomeIcon icon={icon} className="w-5 h-5" />
                 </div>
 
                 <div className="flex-1 min-w-0">
@@ -76,7 +74,7 @@ export default function TransactionList({ transactions, maxItems = 10 }: Transac
                   </div>
                 </div>
 
-                <FontAwesomeIcon icon={faChevronRight} className="ml-2 text-tertiary text-sm flex-shrink-0" />
+                <FontAwesomeIcon icon={faChevronRight} className="ml-2 text-tertiary text-sm flex-shrink-0 w-3 h-3" />
               </div>
             </Link>
           );

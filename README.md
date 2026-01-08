@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NeoWallet
 
-## Getting Started
+A modern, mobile-first wallet application built with **Next.js 15**, **React**, **TypeScript**, and **Tailwind CSS**.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Transaction List**: View your latest transactions with smart date formatting (Today, Yesterday, Day Name, Date).
+- **Transaction Details**: Thorough breakdown of each transaction with status, card info, and totals.
+- **Smart Daily Points**: Intelligent points calculation that adapts to the current season and day.
+- **Dynamic Icons**: Auto-generated transaction icons with consistent color mapping.
+- **Card Balance**: Real-time visualization of card balance and available limit.
+- **Responsive Design**: Mobile-optimized interface with a clean, modern aesthetic.
+
+## 🛠 Tech Stack
+
+- **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Icons**: [FontAwesome](https://fontawesome.com/)
+- **Deployment**: Vercel ready
+
+## 🏃‍♂️ Getting Started
+
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd neowallet
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open within browser**
+   Navigate to [http://localhost:3000](http://localhost:3000) to view the application.
+
+## 📐 Project Structure
+
+```
+src/
+├── app/                 # Next.js App Router pages
+│   ├── page.tsx         # Main Dashboard
+│   ├── layout.tsx       # Root Layout
+│   └── transaction/[id] # Dynamic Transaction Detail Page
+├── components/          # Reusable UI Components
+│   ├── CardBalance.tsx
+│   ├── DailyPoints.tsx
+│   └── TransactionList.tsx
+├── utils/               # Business Logic & Helpers
+│   ├── dailyPoints.ts   # Points calculation algorithm
+│   ├── dateFormat.ts    # Date formatting logic
+│   └── iconGenerator.ts # Color generation for icons
+└── types.ts             # TypeScript interfaces
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🧠 Business Logic
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Daily Points Calculation
+Points are calculated based on the current season (Spring, Summer, Autumn, Winter):
+- Day 1 of season: **2 points**
+- Day 2 of season: **3 points**
+- Day 3+: **100% of previous day + 60% of day before previous**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+For amounts > 1000, points are formatted with "K" (e.g., 14.5K).
 
-## Learn More
+## 🎨 Design Decisions
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Mobile First**: Designed specifically for mobile constraints (max-width: 512px).
+- **Tailwind CSS**: Utilized for utility-first consistent styling.
+- **Clean UI**: Minimized clutter, focused on data readability.

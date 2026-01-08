@@ -1,0 +1,170 @@
+[
+  {
+    "id": "1",
+    "type": "payment",
+    "amount": 14.06,
+    "transactionName": "Apple",
+    "transactionDescription": "Card Number Used",
+    "date": "2026-01-07T10:30:00Z",
+    "pending": true,
+    "authorizedUser": "Diana",
+    "icon": "apple",
+    "status": "Pending",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "2",
+    "type": "payment",
+    "amount": 174.00,
+    "transactionName": "Payment",
+    "transactionDescription": "From JPMorgan Chase Bank National Association",
+    "date": "2026-01-07T14:20:00Z",
+    "icon": "building-columns",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "3",
+    "type": "payment",
+    "amount": 3.24,
+    "transactionName": "Apple",
+    "transactionDescription": "Card Number Used",
+    "date": "2026-01-07T09:15:00Z",
+    "authorizedUser": "Diana",
+    "icon": "apple",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "4",
+    "type": "payment",
+    "amount": 999.71,
+    "transactionName": "Payment",
+    "transactionDescription": "From JPMorgan Chase Bank National Association",
+    "date": "2026-01-06T16:45:00Z",
+    "icon": "building-columns",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "5",
+    "type": "payment",
+    "amount": 73.58,
+    "transactionName": "Payment",
+    "transactionDescription": "From JPMorgan Chase Bank National Association",
+    "date": "2026-01-05T11:30:00Z",
+    "icon": "building-columns",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "6",
+    "type": "credit",
+    "amount": 21.61,
+    "transactionName": "IKEA",
+    "transactionDescription": "Round Rock, TX",
+    "date": "2025-10-01T12:47:00Z",
+    "icon": "store",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "7",
+    "type": "credit",
+    "amount": 73.58,
+    "transactionName": "Target",
+    "transactionDescription": "Cedar Park, TX",
+    "date": "2025-09-28T15:20:00Z",
+    "icon": "bullseye",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "8",
+    "type": "credit",
+    "amount": 7.50,
+    "transactionName": "Airalo",
+    "transactionDescription": "Online Purchase",
+    "date": "2025-05-26T12:47:00Z",
+    "icon": "wifi",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "9",
+    "type": "payment",
+    "amount": 125.00,
+    "transactionName": "Payment",
+    "transactionDescription": "From Wells Fargo Bank",
+    "date": "2026-01-04T09:00:00Z",
+    "icon": "building-columns",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "10",
+    "type": "credit",
+    "amount": 45.99,
+    "transactionName": "Amazon",
+    "transactionDescription": "Online Purchase",
+    "date": "2026-01-03T18:30:00Z",
+    "icon": "cart-shopping",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "11",
+    "type": "credit",
+    "amount": 89.50,
+    "transactionName": "Whole Foods",
+    "transactionDescription": "Austin, TX",
+    "date": "2026-01-02T14:15:00Z",
+    "icon": "basket-shopping",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "12",
+    "type": "payment",
+    "amount": 250.00,
+    "transactionName": "Payment",
+    "transactionDescription": "From Bank of America",
+    "date": "2026-01-01T10:00:00Z",
+    "icon": "building-columns",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "13",
+    "type": "credit",
+    "amount": 15.75,
+    "transactionName": "Starbucks",
+    "transactionDescription": "Coffee Shop",
+    "date": "2025-12-30T08:45:00Z",
+    "icon": "mug-hot",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "14",
+    "type": "credit",
+    "amount": 199.99,
+    "transactionName": "Best Buy",
+    "transactionDescription": "Electronics Store",
+    "date": "2025-12-28T16:20:00Z",
+    "icon": "tv",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  },
+  {
+    "id": "15",
+    "type": "payment",
+    "amount": 500.00,
+    "transactionName": "Payment",
+    "transactionDescription": "From Chase Bank",
+    "date": "2025-12-25T12:00:00Z",
+    "icon": "building-columns",
+    "status": "Approved",
+    "cardDetails": "RBC Bank Debit Card"
+  }
+]
